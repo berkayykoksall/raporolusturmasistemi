@@ -33,6 +33,5 @@ Many small teams, technicians, and developers still rely on repetitive manual co
 ## 🚀 Getting Started
 
 1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/berkayykoksall/raporolusturmasistemi.git](https://github.com/berkayykoksall/raporolusturmasistemi.git)
-   cd raporolusturmasistemi
+git clone [https://github.com/berkayykoksall/raporolusturmasistemi.git](https://github.com/berkayykoksall/raporolusturmasistemi.git)
+cd raporolusturmasistemi
